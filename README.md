@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi 👋 I'm Priyadharshini
 
-<!--
-**priya107-eng/priya107-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+💼 Software Development Intern @ Zoho
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Full Stack Developer | AI Enthusiast
+
+---
+
+## 🚀 Tech Stack
+
+- Java
+- JavaScript
+- React.js
+- Node.js
+- HTML5
+- CSS3
+- MySQL
+- Firebase
+- Zoho Catalyst
+- Zoho Analytics
+
+---
+
+## 🏆 Achievements
+
+🥇 SNS College Appathon - 1st Prize
+
+🏆 Department Techkathon Winner
+
+💼 Zoho Internship 
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn - https://www.linkedin.com/in/priyadharshini-it/
+
+Portfolio - https://priya107-eng.github.io/my-portfolio/
+
+Email - athi876080@gmail.com
