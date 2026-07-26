@@ -14,6 +14,7 @@
 - JavaScript
 - React.js
 - Node.js
+- Android App Devolopment
 - HTML5
 - CSS3
 - MySQL
