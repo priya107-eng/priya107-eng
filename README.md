@@ -1,60 +1,69 @@
 <div align="center">
 
-# 👋 Hi, I'm Priyadharshini
+# 👋 Hi, I'm Priyadharshini A
 
-### 🎓 Final Year IT Student • 💻 Full Stack Developer • 🤖 AI Enthusiast
+### 🎓 Final Year B.Tech IT Student
 
-🌟 *Passionate about building practical software solutions and learning new technologies.*
+### 💻 Software Developer | 🌐 Full Stack Developer | 🤖 AI Enthusiast
+
+📍 Tenkasi, Tamil Nadu, India
+
+*Passionate about developing efficient software solutions and continuously improving my technical skills.*
 
 </div>
 
 ---
 
-## 🌈 About Me
+## 🌸 About Me
 
-I am a **Final Year B.Tech Information Technology student** with a strong interest in Software Development, Full Stack Development, and Artificial Intelligence.
+I am a **Final Year B.Tech Information Technology student** with practical experience in web development, Android application development, REST API integration, analytics dashboards, and automation solutions.
 
-💼 Completed my **Software Development Internship at Zoho**
-
-🚀 I enjoy developing real-world applications and exploring new technologies.
-
-🌱 Currently improving my skills in **Java, DSA, Full Stack Development, and AI**
-
-🎯 My goal is to begin my career as a **Software Developer**
-
----
-
-## 🛠️ Tech Stack
-
-| Category             | Technologies                                  |
-| -------------------- | --------------------------------------------- |
-| 🔵 Programming       | Java, JavaScript, Python, SQL                 |
-| 🟠 Frontend          | HTML5, CSS3, JavaScript, React.js             |
-| 🟢 Backend           | Node.js, Express.js, JSP, Servlets, REST APIs |
-| 🟣 Database          | MySQL, Firebase                               |
-| 🔴 Cloud & Analytics | Zoho Catalyst, Zoho Analytics                 |
-| 🟡 App Development   | Java, Android Studio                          |
-| ⚫ Development Tools  | Git, GitHub, VS Code, IntelliJ IDEA, Postman  |
+* 💼 Software Developer Intern at **Zoho Corporation**
+* 🎓 Pursuing B.Tech Information Technology with a **CGPA of 9.0**
+* 💻 Interested in Software Development and Full Stack Development
+* 📊 Experienced in building analytics dashboards using Zoho technologies
+* 🔗 Familiar with REST APIs, API integration, and OAuth authentication
+* 🌱 Currently improving my Java, Data Structures, and problem-solving skills
+* 🎯 Aspiring to begin my career as a Software Developer
 
 ---
 
-## 💼 Internship Experience
+## 🛠️ Technical Skills
 
-### 🏢 Software Development Intern — Zoho
+| Category              | Technologies                                     |
+| --------------------- | ------------------------------------------------ |
+| 🔵 Programming        | Java, Basic C++, JavaScript                      |
+| 🟠 Web Development    | HTML5, CSS3, React.js, Node.js                   |
+| 🟢 Core Concepts      | OOP, Data Structures, REST APIs, SDLC            |
+| 🟣 Mobile Development | Android Studio, Java, XML, RecyclerView          |
+| 🟡 Databases          | Firebase, SQL                                    |
+| 🔴 Zoho Technologies  | Zoho Catalyst, Zoho Analytics, Zoho Desk         |
+| ⚫ Tools               | Git, GitHub, VS Code, Postman, XAMPP             |
+| 🔐 Other Skills       | OAuth Authentication, Debugging, API Integration |
 
-During my internship at Zoho, I gained hands-on experience in:
+---
 
-* ☁️ Cloud application development
-* 🔗 REST API integration
-* 🔐 User authentication
-* 🗃️ Data management
-* 📊 Analytics dashboards
-* ⚙️ Cloud functions
-* 🧩 Configuration-driven application development
+## 💼 Professional Experience
+
+### 🏢 Software Developer Intern — Zoho Corporation
+
+📅 June 2026
+
+During my internship at Zoho, I gained hands-on experience in developing web applications, integrating REST APIs, managing authentication, and creating analytics dashboards.
+
+### My Contributions
+
+* ☁️ Developed web applications using Zoho Catalyst
+* 📊 Connected Zoho Analytics with applications for business reporting
+* 🔗 Built and integrated REST APIs
+* 🔐 Implemented OAuth authentication
+* 🧩 Worked on configuration-driven application workflows
+* 🛠️ Debugged and improved backend services
+* 🤝 Collaborated with the development team on API integration and troubleshooting
 
 ### Technologies Used
 
-`Zoho Catalyst` • `Zoho Analytics` • `Zoho Desk` • `Node.js` • `JavaScript` • `REST APIs`
+`Zoho Catalyst` • `Zoho Analytics` • `Zoho Desk` • `Node.js` • `JavaScript` • `HTML` • `CSS` • `REST APIs` • `OAuth`
 
 ---
 
@@ -62,56 +71,135 @@ During my internship at Zoho, I gained hands-on experience in:
 
 ### 📊 Generic Analytics Engine
 
-A configuration-driven analytics application that supports dynamic data sources, analytics jobs, user-specific workspaces, dashboards, and reports.
+Developed a configuration-driven analytics application using Zoho Catalyst and Zoho Analytics.
 
-**Tech Stack:** `Zoho Catalyst` `Zoho Analytics` `Node.js` `JavaScript`
+* Designed configurable REST API integrations
+* Automated data import into Zoho Analytics workspaces
+* Built interactive analytics dashboards
+* Implemented user authentication and workspace management
+* Developed configuration-driven workflows
+* Debugged and optimized backend services
 
----
-
-### 🎫 Smart Ticket Management System
-
-A Java Full Stack application for creating, tracking, managing, and resolving customer support tickets using MVC architecture.
-
-**Tech Stack:** `Java` `JSP` `Servlets` `JDBC` `MySQL`
-
----
-
-### 🎓 Student Result Management System
-
-A web application for managing student results and generating GPA, pass percentage, subject analysis, and topper reports.
-
-**Tech Stack:** `PHP` `MySQL` `HTML` `CSS` `JavaScript`
+**Technologies:**
+`Zoho Catalyst` `Zoho Analytics` `Node.js` `JavaScript` `HTML` `CSS` `OAuth`
 
 ---
 
-### 📚 Library and Resource Management Application
+### 🏠 Hostel Support Management System
 
-An Android application that allows students to browse books, pre-book available books, and access digital study resources.
+Developed a hostel complaint management application integrated with Zoho Desk APIs.
 
-**Tech Stack:** `Java` `Android Studio` `Firebase` `Google Drive API`
+* Automated support ticket creation
+* Implemented issue tracking
+* Integrated Zoho Desk REST APIs
+* Implemented OAuth authentication
+* Customized Zoho Desk Help Centre workflows
+* Developed backend services using Zoho Catalyst
+
+**Technologies:**
+`Zoho Desk API` `Zoho Catalyst` `Node.js` `JavaScript` `HTML` `CSS` `OAuth`
 
 ---
 
-## 🏆 Achievements
+### 🔗 URL Analytics Dashboard
 
-🥇 **1st Prize** — SNS College Appathon
+Developed a dashboard for analyzing URLs and displaying webpage information.
 
-🏆 **IT Department Winner** — College Techkathon
+* Extracted webpage metadata and SEO-related information
+* Built backend APIs for processing analytics data
+* Designed interactive data visualizations
+* Improved backend performance using modular architecture
 
-💼 Successfully completed a **Software Development Internship at Zoho**
+**Technologies:**
+`Zoho Catalyst Advanced I/O` `Node.js` `JavaScript` `HTML` `CSS`
 
-💡 Participated in **MSME Idea Hackathons**
+---
 
-📜 Completed multiple technical certifications and internships
+### 📚 Library Resource Management App
+
+Developed an Android application for managing library books and academic resources.
+
+* Enabled students to search for books
+* Added a book pre-booking feature
+* Allowed teachers to upload notes and study materials
+* Integrated Firebase for data storage
+
+**Technologies:**
+`Java` `XML` `Android Studio` `Firebase`
+
+---
+
+### 🧠 APTIX — Aptitude Practice App
+
+Developed an Android application that helps students practise aptitude questions and improve their problem-solving skills.
+
+* Created aptitude practice categories
+* Used RecyclerView to display content
+* Integrated Firebase for data management
+* Designed an interactive and user-friendly interface
+
+**Technologies:**
+`Java` `Android Studio` `XML` `RecyclerView` `Firebase`
+
+---
+
+### 🪑 Exam Hall Seating Planner
+
+Developed an automated system for generating exam hall seating arrangements.
+
+* Implemented dynamic hall allocation
+* Added department and year-wise student separation
+* Automated Word and Excel report generation
+* Reduced the manual effort required for seating-plan preparation
+
+**Technologies:**
+`HTML` `CSS` `JavaScript` `Firebase`
+
+---
+
+## 🎓 Education
+
+### B.Tech Information Technology
+
+🏫 JP College of Engineering
+📅 2023 – 2027
+⭐ CGPA: **9.0**
+
+### Higher Secondary Education
+
+🏫 Hithayathul Islam Higher Secondary School
+📅 2022 – 2023
+⭐ Percentage: **92%**
+
+---
+
+## 📜 Certifications
+
+* 💻 Diploma in Computer Applications — KCC Computer Center
+* ⚛️ React.js Course — Campus Connection
+* 📱 Android App Development — Vinsup Technologies
+* 🤖 Introduction to Generative AI and Agents — Microsoft
+* 🎨 Computer Graphics — NPTEL
+
+---
+
+## 👩‍💼 Leadership and Activities
+
+* 🎯 Coordinator of the **Tech Tact Technical Club**
+* 🎤 Organized and managed technical events
+* 💡 Participated in individual and team hackathons
+* 🤝 Member of the **Social Club**
+* 🌍 Languages known: Tamil and English
 
 ---
 
 ## 🌱 Currently Learning
 
 ```text
-☕ Advanced Java
+☕ Java and Object-Oriented Programming
 🧩 Data Structures and Algorithms
 🌐 Full Stack Web Development
+🔗 REST API Development
 🤖 Artificial Intelligence
 💡 Problem Solving
 ```
@@ -120,25 +208,26 @@ An Android application that allows students to browse books, pre-book available 
 
 ## 🎯 Career Objective
 
-> To begin my career as a Software Developer, apply my technical knowledge to meaningful projects, continuously improve my problem-solving skills, and grow as a technology professional.
+> To begin my career as a Software Developer, contribute to meaningful software projects, apply my technical knowledge, and continuously grow as a technology professional.
 
 ---
 
-## 📬 Connect With Me
+## 📫 Connect With Me
 
 | Platform     | Link                                                               |
 | ------------ | ------------------------------------------------------------------ |
 | 💼 LinkedIn  | [Connect with me](https://www.linkedin.com/in/priyadharshini-it/)  |
 | 🌐 Portfolio | [Visit my portfolio](https://priya107-eng.github.io/my-portfolio/) |
-| 🐙 GitHub    | [View my repositories](https://github.com/priya107-eng)            |
-| 📧 Email     | [Send me an email](mailto:athi876080@gmail.com)                    |
+| 🐙 GitHub    | [View my projects](https://github.com/priya107-eng)                |
+| 📧 Email     | [athi876080@gmail.com](mailto:athi876080@gmail.com)                |
+| 📍 Location  | Tenkasi, Tamil Nadu, India                                         |
 
 ---
 
 <div align="center">
 
-### 💜 Thanks for visiting my GitHub profile!
+## 💜 Thank You for Visiting My Profile!
 
-✨ *Learning continuously • Building creatively • Growing every day* ✨
+✨ *Learning continuously • Building creatively • Growing professionally* ✨
 
 </div>
